@@ -7,7 +7,7 @@
     "test": "node test.mjs",
     "dev": "vite",
     "build": "vite build",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler pages deploy"
   },
   "keywords": [],
   "author": "",
